@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796087748306,
+  "updatedAt": 1796122293444,
   "settings": {
     "totalStaff": 4,
     "baseOps": 5,
@@ -372,6 +372,14 @@
       "fab": "工安課",
       "description": "工安課",
       "assignee": "Harvey",
+      "headcount": 1
+    },
+    {
+      "id": "d_1796122293436",
+      "date": "2026-12-11",
+      "fab": "Jay off",
+      "description": "Jay off",
+      "assignee": "Jay",
       "headcount": 1
     }
   ]
